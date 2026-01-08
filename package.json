@@ -30,7 +30,7 @@
     "gulp-delete-lines": "0.0.7",
     "gulp-typedoc": "^2.2.0",
     "gulp-typescript": "^5.0.0-alpha.2",
-    "jest": "^23.1.0",
+    "jest": "^30.2.0",
     "nock-record": "^0.3.3",
     "ts-jest": "^23.10.4",
     "typedoc": "^0.15.0",
